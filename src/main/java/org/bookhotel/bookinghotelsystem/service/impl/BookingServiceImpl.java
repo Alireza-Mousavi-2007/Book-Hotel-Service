@@ -85,6 +85,7 @@ public class BookingServiceImpl implements BookingService {
         )) throw new BookingConflictException("you can't book this , it's already taken");
 
 
+
         book.setStartDate(bookingRequestDTO.getStartDate());
         book.setEndDate(bookingRequestDTO.getEndDate());
 

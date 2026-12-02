@@ -40,6 +40,9 @@ public class Config {
                                                RoomService roomService,
                                                BookingService bookingService) {
         return args -> {
+
+
+
             if (userService.isExistByUsername("Alireza")) return;
 
             var create = authorityService.addAuthority(new AuthorityRequestDTO("CREATE"));
